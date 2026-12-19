@@ -1,0 +1,162 @@
+{
+  "canvas_backgrounds": {
+    "surface-0": "#F3F2EC",
+    "surface-1": "#EAE9E2",
+    "surface-card": "#F6F5F0",
+    "bg-obsidian": "#0B0D11",
+    "bg-obsidian-elev": "#12161E",
+    "bg-code-stage": "#0B0E14"
+  },
+  "pairs": [
+    {
+      "label": "ink-primary on surface-0",
+      "fg": "#111418",
+      "bg": "#F3F2EC",
+      "role": "body_aaa"
+    },
+    {
+      "label": "ink-secondary on surface-0",
+      "fg": "#38424F",
+      "bg": "#F3F2EC",
+      "role": "body_aaa"
+    },
+    {
+      "label": "ink-muted on surface-0",
+      "fg": "#4C5665",
+      "bg": "#F3F2EC",
+      "role": "body"
+    },
+    {
+      "label": "ink-primary on surface-1",
+      "fg": "#111418",
+      "bg": "#EAE9E2",
+      "role": "body_aaa"
+    },
+    {
+      "label": "ink-secondary on surface-1",
+      "fg": "#38424F",
+      "bg": "#EAE9E2",
+      "role": "body_aaa"
+    },
+    {
+      "label": "ink-muted on surface-1",
+      "fg": "#4C5665",
+      "bg": "#EAE9E2",
+      "role": "body"
+    },
+    {
+      "label": "ink-primary on surface-card",
+      "fg": "#111418",
+      "bg": "#F6F5F0",
+      "role": "body_aaa"
+    },
+    {
+      "label": "accent-cobalt on surface-0",
+      "fg": "#1652B8",
+      "bg": "#F3F2EC",
+      "role": "body"
+    },
+    {
+      "label": "accent-copper on surface-0",
+      "fg": "#9E4B16",
+      "bg": "#F3F2EC",
+      "role": "body"
+    },
+    {
+      "label": "surface-0 on accent-cobalt (button)",
+      "fg": "#F3F2EC",
+      "bg": "#1652B8",
+      "role": "body"
+    },
+    {
+      "label": "ink-on-dark on accent-cobalt-bright (dark stage CTA)",
+      "fg": "#F4F4F0",
+      "bg": "#1D4ED8",
+      "role": "body"
+    },
+    {
+      "label": "ink-on-dark on bg-obsidian",
+      "fg": "#F4F4F0",
+      "bg": "#0B0D11",
+      "role": "body_aaa"
+    },
+    {
+      "label": "ink-on-dark-muted on bg-obsidian",
+      "fg": "#A9B3C1",
+      "bg": "#0B0D11",
+      "role": "body_aaa"
+    },
+    {
+      "label": "ink-on-dark on bg-obsidian-elev (HUD)",
+      "fg": "#F4F4F0",
+      "bg": "#12161E",
+      "role": "body_aaa"
+    },
+    {
+      "label": "ink-on-dark-muted on bg-obsidian-elev (HUD)",
+      "fg": "#A9B3C1",
+      "bg": "#12161E",
+      "role": "body_aaa"
+    },
+    {
+      "label": "border-ui-light on surface-0",
+      "fg": "#697380",
+      "bg": "#F3F2EC",
+      "role": "ui"
+    },
+    {
+      "label": "border-ui-dark on bg-obsidian",
+      "fg": "#64748B",
+      "bg": "#0B0D11",
+      "role": "ui"
+    },
+    {
+      "label": "focus-light on surface-0",
+      "fg": "#1652B8",
+      "bg": "#F3F2EC",
+      "role": "focus"
+    },
+    {
+      "label": "focus-dark on bg-obsidian",
+      "fg": "#60A5FA",
+      "bg": "#0B0D11",
+      "role": "focus"
+    },
+    {
+      "label": "Inspector",
+      "fg": "#c6d0dd",
+      "bg": "#12161e",
+      "role": "body"
+    },
+    {
+      "label": "Inspector labels",
+      "fg": "#58a6ff",
+      "bg": "#12161e",
+      "role": "body"
+    },
+    {
+      "label": "Firmware title",
+      "fg": "#E2E8F0",
+      "bg": "#070C12",
+      "role": "body"
+    },
+    {
+      "label": "Embedded Systems",
+      "fg": "#10B981",
+      "bg": "#070C12",
+      "role": "body"
+    },
+    {
+      "label": "Firmware summary",
+      "fg": "#C6D0DD",
+      "bg": "#070C12",
+      "role": "body"
+    },
+    {
+      "label": "Firmware stream blue",
+      "fg": "#3B82F6",
+      "bg": "#070C12",
+      "role": "body"
+    }
+  ]
+}

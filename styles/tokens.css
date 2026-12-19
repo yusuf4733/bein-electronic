@@ -1,0 +1,53 @@
+/* BEIN Electronic v8 Design Tokens — on.energy Dark-to-Cleanroom Light Architecture */
+:root {
+  /* Light Cleanroom Surfaces */
+  --surface-0: #F3F2EC;
+  --surface-1: #EAE9E2;
+  --surface-2: #DFE0D8;
+  --surface-card: #F6F5F0;
+
+  /* Dark Obsidian Architectural Surfaces (Hero, 3D Workbench, 3D Box Build, Code Film, Avionics, Footer) */
+  --bg-obsidian: #0B0D11;
+  --bg-obsidian-elev: #12161E;
+  --bg-code-stage: #0B0E14;
+
+  /* Ink on Light */
+  --ink-primary: #111418;
+  --ink-secondary: #38424F;
+  --ink-muted: #4C5665;
+
+  /* Ink on Dark */
+  --ink-on-dark: #F4F4F0;
+  --ink-on-dark-muted: #A9B3C1;
+
+  /* Precision Hardware Accents */
+  --accent-cobalt: #1652B8;
+  --accent-cobalt-hover: #0F3E8E;
+  --accent-cobalt-bright: #2563EB;
+  --accent-copper: #9E4B16;
+  --accent-signal: #58A6FF;
+  --accent-emerald: #22C55E;
+  --accent-amber: #F59E0B;
+  --accent-fault: #F87171;
+
+  /* Borders & Focus */
+  --border-hairline-light: #CFD1C8;
+  --border-ui-light: #697380;
+  --border-hairline-dark: #232B38;
+  --border-ui-dark: #64748B;
+  --focus-light: #1652B8;
+  --focus-dark: #60A5FA;
+
+  /* Typography */
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Motion & Layout */
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --container-max: 1360px;
+  --gutter: clamp(20px, 3.2vw, 48px);
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+}

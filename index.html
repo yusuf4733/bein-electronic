@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <title>BEIN Electronic — Canadian PCB Assembly, Hardware Design &amp; Box Build</title>
+  <meta name="description" content="BEIN Electronic in North York, Ontario, Canada offers PCB assembly, schematic and mechanical design, reverse engineering, embedded firmware, software interfaces, and box build integration.">
+  <link rel="stylesheet" href="./styles/fonts.css">
+  <link rel="stylesheet" href="./styles/tokens.css">
+  <link rel="stylesheet" href="./styles/main.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./vendor/three/build/three.webgpu.js",
+      "three/webgpu": "./vendor/three/build/three.webgpu.js",
+      "three/tsl": "./vendor/three/build/three.tsl.js",
+      "three/addons/": "./vendor/three/examples/jsm/",
+      "gsap": "./vendor/gsap/index.js",
+      "gsap/ScrollTrigger": "./vendor/gsap/ScrollTrigger.js",
+      "lenis": "./vendor/lenis/dist/lenis.mjs"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+    <div class="nav-inner">
+      <a class="brand-mark" href="#hero" aria-label="BEIN Electronic home">
+        <svg class="brand-icon" viewBox="0 0 42 30" width="36" height="26" aria-hidden="true">
+          <path fill="currentColor" fill-rule="evenodd" d="M1 2H14L20 8V13L18 15L20 17V22L14 28H1ZM6 7V12.5H13L15 10.5V9L13 7ZM6 17.5V23H13L15 21V19.5L13 17.5ZM23 2H41L37 7H28V12.5H39V17.5H28V23H41L37 28H23Z"/>
+        </svg>
+        <span class="brand-name">BEIN Electronic</span>
+      </a>
+
+      <button id="nav-menu" type="button" aria-expanded="false" aria-label="Toggle navigation" aria-controls="primary-links">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 7h16M2 13h16"/></svg>
+      </button>
+      <ul class="nav-links" id="primary-links">
+        <li><a href="#disciplines">Disciplines</a></li>
+        <li><a href="#workbench">Workbench</a></li>
+        <li><a href="#box-build">Box Build</a></li>
+        <li><a href="#code-film">Firmware</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#quality">Quality</a></li>
+      </ul>
+
+      <a class="nav-cta" href="#rfq">Talk to an engineer</a>
+    </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </nav>
+
+  <main id="main-content">
+    <!-- SECTION 1: HERO (100vh Full-Bleed Autoplay Video) -->
+    <header class="home-hero" id="hero" data-theme="dark">
+      <div class="hero-media-layer">
+        <img class="hero-poster" fetchpriority="high" src="./varliklar_v8/assets/bein_v8_hero_poster.webp" alt="">
+        <video
+          id="hero-video"
+          class="hero-video"
+          autoplay
+          loop
+          muted
+          playsinline
+          preload="auto"
+          poster="./varliklar_v8/assets/bein_v8_hero_poster.webp"
+          aria-hidden="true"
+        >
+          <source src="./varliklar_v8/assets/bein_v8_hero_30fps.webm" type="video/webm"><source src="./varliklar_v8/assets/bein_v8_hero_30fps.mp4" type="video/mp4">
+        </video>
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-headline-wrap">
+          <h1 class="hero-title blur-reveal" id="hero-title">
+            <span class="hero-line">Electronics built</span>
+            <span class="hero-line">from schematic to enclosure.</span>
+          </h1>
+        </div>
+
+        <div class="hero-footer-bar">
+          <p class="hero-lead">
+            Circuit design, PCB assembly, and box build integration under one roof in North York, Ontario.
+          </p>
+          <a class="hero-scroll-cue" href="#intro" aria-label="Scroll to engineering overview">
+            <span class="hero-scroll-label">Scroll</span>
+            <span class="hero-scroll-line" aria-hidden="true"></span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- SECTION 2: EDITORIAL INTRO (Architectural Overview + Factual Proof Ledger) -->
+    <section class="intro-section" id="intro" data-theme="light">
+      <div class="container">
+        <div class="intro-statement-wrap">
+          <div class="eyebrow">01 — North York Engineering</div>
+          <p class="intro-copy copy-reveal" id="intro-copy">
+            BEIN Electronic turns circuit requirements into production hardware. From schematic capture and multilayer layout to automated assembly, firmware bring-up, and CNC box build, one North York team owns every step to final sign-off.
+          </p>
+        </div>
+        <div class="pillars-grid metrics-ledger" aria-label="BEIN Electronic engineering facts">
+          <article class="pillar-item metric-card">
+            <span class="metric-value">10+ yrs</span>
+            <h2 class="pillar-title">Bench Experience</h2>
+            <p class="pillar-desc">
+              Proven circuit engineering, multilayer layout, and repeatable assembly delivered from North York, Ontario.
+            </p>
+          </article>
+          <article class="pillar-item metric-card">
+            <span class="metric-value">06</span>
+            <h2 class="pillar-title">Single-Roof Disciplines</h2>
+            <p class="pillar-desc">
+              Design, legacy recovery, PCBA, firmware, control interfaces, and enclosed box build without vendor handoffs.
+            </p>
+          </article>
+          <article class="pillar-item metric-card">
+            <span class="metric-value">100%</span>
+            <h2 class="pillar-title">Customer-Owned IP</h2>
+            <p class="pillar-desc">
+              Every native schematic, Gerber package, BOM, and mechanical CAD model transfers cleanly to your engineering team.
+            </p>
+          </article>
+          <article class="pillar-item metric-card">
+            <span class="metric-value">07</span>
+            <h2 class="pillar-title">Industries Served</h2>
+            <p class="pillar-desc">
+              Production deliveries across medical, automotive, lighting, industrial automation, and unmanned hardware platforms.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: SIX DISCIPLINES, ONE ROOF (Zero Watermarks, pin=false, Autonomous Horizontal Marquee) -->
+    <section class="disciplines-section" id="disciplines" data-theme="light" data-pin="false">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-heading-group">
+            <div class="eyebrow">02 — Capabilities</div>
+            <h2 class="section-title">Six Disciplines, One Roof</h2>
+            <p class="section-subtitle">
+              Engage our North York bench at any stage—from a single prototype spin to complete turnkey hardware delivery.
+            </p>
+          </div>
+          <div class="rail-nav-controls" aria-label="Navigate service disciplines">
+            <button type="button" class="rail-arrow-btn" id="rail-prev" aria-label="Previous discipline">
+              <svg viewBox="0 0 18 18" width="18" height="18" aria-hidden="true">
+                <path d="M11.5 4.25L6.75 9L11.5 13.75" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <button type="button" class="rail-arrow-btn" id="rail-next" aria-label="Next discipline">
+              <svg viewBox="0 0 18 18" width="18" height="18" aria-hidden="true">
+                <path d="M6.5 4.25L11.25 9L6.5 13.75" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee-viewport" id="disciplines-marquee" tabindex="0" aria-label="Six BEIN Electronic disciplines horizontal showcase">
+        <div class="marquee-track" id="disciplines-track"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: 3D SCENE A — INTERACTIVE PCB WORKBENCH (Full-Bleed 100vw Obsidian Studio #0B0D11 + TSL Copper/Cobalt Pulse) -->
+    <section class="workbench-section" id="workbench" data-theme="dark" data-scene="pcb-workbench">
+      <div class="container">
+        <div class="scene-header-bar scene-header-dark">
+          <div>
+            <div class="eyebrow eyebrow-dark">03 — Hardware Architecture</div>
+            <h2 class="section-title">PCB Workbench</h2>
+            <p class="section-subtitle">
+              <strong>BE-CC-01-A3 · Current &amp; Voltage Routing Board</strong><br>
+              An ATMEGA2560 drives nine isolated relay channels—four HK19F signal relays and five 10 A power relays—powered by dual LM2596 and XL6009 switching converters.
+            </p>
+            <span id="pcb-mode" class="sr-only">BE-CC-01-A3</span>
+          </div>
+          <div class="scene-controls" data-controls-count="5" role="group" aria-label="PCB workbench controls">
+            <button type="button" class="ctrl-btn-dark ctrl-btn-dark-accent" id="wb-lift-btn">Lift Next</button>
+            <button type="button" class="ctrl-btn-dark" id="wb-pan-btn" aria-pressed="false" title="Toggle left-drag Pan mode (or hold Space / right-drag)">Pan</button>
+            <button type="button" class="ctrl-btn-dark" id="wb-reset-btn">Reset</button>
+            <button type="button" class="box-zoom-btn" id="wb-zoom-out" aria-label="Zoom out" title="Zoom out">−</button>
+            <button type="button" class="box-zoom-btn" id="wb-zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="stage-full-bleed workbench-stage-wrap">
+        <div id="workbench-canvas-host" class="webgl-stage-host" aria-label="Interactive PCB workbench with ESD tweezers"></div>
+        <div id="workbench-static-fallback" class="stage-static-fallback">
+          <img src="./varliklar_v8/assets/disc_v8_02_design.webp" alt="Overhead reference view of a populated multilayer printed circuit board" loading="lazy" decoding="async">
+        </div>
+
+        <aside class="inspector-callout" id="wb-card" aria-live="polite">
+          <div class="callout-head">
+            <span class="callout-ref" id="wb-ref">PCB</span>
+            <span class="callout-pkg" id="wb-pkg">Multilayer</span>
+          </div>
+          <h3 class="callout-title" id="wb-title">Board assembly</h3>
+          <p class="callout-note" id="wb-note">
+            ATMEGA2560 control over nine isolated relay channels with dual LM2596 and XL6009 supplies.
+          </p>
+        <dl class="inspection"><dt>Inspection</dt><dd id="wb-check"></dd><dt>Design</dt><dd id="wb-why"></dd></dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SECTION 5: 3D SCENE B — REAL 3D EXPLODED BOX BUILD ANATOMY (Full-Bleed 100vw Obsidian Studio #0B0D11, 5 Named Layers, <=2 Controls) -->
+    <section class="box-section" id="box-build" data-theme="dark" data-scene="box-anatomy" data-pin="false">
+      <div class="container">
+        <div class="scene-header-bar scene-header-dark">
+          <div>
+            <div class="eyebrow eyebrow-dark">04 — Mechanical Integration</div>
+            <h2 class="section-title">Box Build Anatomy</h2>
+            <p class="section-subtitle">
+              <strong>BE-CC-01-A3 · 5-Axis CNC Aluminum Enclosure</strong><br>
+              Machined aluminum housing, internal XH4 wire harness, optical relay light-pipe, and precision port cutouts engineered as one production assembly.
+            </p>
+            <span id="box-mode" class="sr-only">BE-CC-01-A3</span>
+          </div>
+          <div class="scene-controls" data-controls-count="3" role="group" aria-label="Box build controls">
+            <label class="scrub">Separation <input type="range" min="0" max="100" step="1" value="0" id="box-scrub"><output for="box-scrub" id="box-percent">0%</output></label>
+            <button type="button" class="ctrl-btn-dark" id="box-pan-btn" aria-pressed="false" title="Toggle left-drag Pan mode (or hold Space / right-drag)">Pan</button>
+            <button type="button" class="ctrl-btn-dark" id="box-reset-btn">Reset View</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="stage-full-bleed box-stage-wrap">
+        <div id="box-canvas-host" class="webgl-stage-host box-stage-host" aria-label="Interactive 3D five-layer aluminum enclosure assembly"></div>
+        <div id="box-static-fallback" class="stage-static-fallback">
+          <img src="./varliklar_v8/assets/disc_v8_06_boxbuild.webp" alt="Box build reference with machined aluminum lid, circuit boards and internal harness" loading="lazy" decoding="async">
+        </div>
+        <div class="box-zoom-controls" role="group" aria-label="Box build zoom controls">
+          <button type="button" class="box-zoom-btn" id="box-zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
+          <button type="button" class="box-zoom-btn" id="box-zoom-out" aria-label="Zoom out" title="Zoom out">−</button>
+        </div>
+
+      </div>
+
+      <div class="container">
+        <ol class="box-layer-rail" id="box-layer-rail" aria-label="Enclosure mechanical layers">
+          <li><button type="button" aria-pressed="false" class="box-layer-item" data-layer="layer_lid">
+            <span class="layer-num">01</span>
+            <span class="layer-name">CNC Top Lid</span>
+          </button></li>
+          <li><button type="button" aria-pressed="false" class="box-layer-item" data-layer="layer_lightpipe_gasket">
+            <span class="layer-num">02</span>
+            <span class="layer-name">LED Light-Pipe &amp; Gasket</span>
+          </button></li>
+          <li><button type="button" aria-pressed="false" class="box-layer-item" data-layer="layer_harness">
+            <span class="layer-num">03</span>
+            <span class="layer-name">Internal XH4 Harness</span>
+          </button></li>
+          <li><button type="button" aria-pressed="false" class="box-layer-item" data-layer="layer_pcb_bein">
+            <span class="layer-num">04</span>
+            <span class="layer-name">BE-CC-01-A3 Routing PCB</span>
+          </button></li>
+          <li><button type="button" aria-pressed="false" class="box-layer-item" data-layer="layer_cnc_base">
+            <span class="layer-num">05</span>
+            <span class="layer-name">5-Axis CNC Base</span>
+          </button></li>
+        </ol>
+        <p id="box-note" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="firmware" id="code-film" data-theme="dark">
+      <canvas id="firmware-stream" aria-hidden="true"></canvas>
+      <div class="container">
+        <p class="eyebrow eyebrow-dark">05 — Embedded Systems</p>
+        <h2>Firmware &amp; Control Software</h2>
+        <p>Bare-metal and RTOS firmware engineered for deterministic relay routing, power conversion, flight telemetry, and dedicated desktop or mini-PC operator control.</p>
+      </div>
+    </section>
+
+    <section id="products" aria-label="Products and custom platforms">
+    <section class="avionics-section home-full-bleed-text-video" id="avionics" data-theme="dark" data-scene="video-displacement">
+      <div class="avionics-media-stage">
+        <video
+          id="avionics-video"
+          class="avionics-source-video"
+          loop
+          muted
+          playsinline
+          preload="none"
+          data-poster="./varliklar_v8/assets/bein_v8_avionics_poster.webp"
+          aria-hidden="true"
+        >
+          <source data-src="./varliklar_v8/assets/bein_v8_avionics_30fps.webm" type="video/webm"><source data-src="./varliklar_v8/assets/bein_v8_avionics_30fps.mp4" type="video/mp4">
+        </video>
+        <canvas
+          id="avionics-displacement-canvas"
+          class="video-displacement-canvas"
+          aria-label="Custom industrial unmanned platform electronics and carbon-aluminum airframe"
+        ></canvas>
+        <div class="avionics-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container avionics-overlay">
+        <div class="avionics-copy-block">
+          <p class="eyebrow eyebrow-dark">06 — Field Platforms</p>
+          <h2 class="avionics-title">Unmanned Systems &amp; Integrated Avionics</h2>
+          <p class="avionics-desc">
+            Flight-control carrier boards, high-current power distribution assemblies, carbon-aluminum airframes, and ground control interfaces engineered together for field reliability.
+          </p>
+          <a class="avionics-link" href="#rfq">Discuss a platform build</a>
+        </div>
+      </div>
+    </section>
+
+      <div class="product-catalog" id="products-grid" data-theme="light">
+        <div class="container">
+          <div class="section-heading-group">
+            <div class="eyebrow">06B — Hardware Platforms</div>
+            <h2 class="section-title">Custom Hardware &amp; Platforms</h2>
+            <p class="section-subtitle">
+              Representative production builds spanning unmanned avionics, machined CNC enclosures, mixed-technology PCBAs, and bench verification.
+            </p>
+          </div>
+          <div class="platforms" id="platforms-showcase">
+            <article class="platform-card" data-dwell="4600">
+              <div class="platform-media platform-reel" aria-label="Custom UAV flight and avionics visual showcase">
+                <img class="reel-slide is-active" src="./varliklar_v8/assets/prod_v8_01.webp" alt="Matte-black high-speed cruciform interceptor UAV studio profile" loading="lazy" decoding="async">
+                <img class="reel-slide" src="./varliklar_v8/assets/card1_e_quad_uav.webp" alt="Heavy carbon-aluminum industrial quad-rotor UAV with EO/IR gimbal" loading="lazy" decoding="async">
+                <img class="reel-slide" src="./varliklar_v8/assets/card1_c_cutaway.webp" alt="Open fuselage avionics bay revealing internal flight-control stack" loading="lazy" decoding="async">
+                <img class="reel-slide" src="./varliklar_v8/assets/card1_f_gimbal.webp" alt="Precision 2-axis CNC machined EO/IR sapphire optical gimbal assembly" loading="lazy" decoding="async">
+                <img class="reel-slide" src="./varliklar_v8/assets/card1_d_flyby.webp" alt="High-speed horizontal interceptor flight pass" loading="lazy" decoding="async">
+                <div class="reel-dots" role="tablist" aria-label="UAV showcase slides"></div>
+              </div>
+              <span class="platform-spec-tag">AVIONICS · PDB · AIRFRAME</span>
+              <h3>Custom UAV Flight &amp; Avionics Stack</h3>
+              <p>Integrated flight-control carrier boards, redundant sensor buses, and high-current power distribution packaged into stealth carbon-aluminum airframes.</p>
+              <a href="#rfq">Inquire</a>
+            </article>
+
+            <article class="platform-card" data-dwell="5000">
+              <div class="platform-media platform-reel" aria-label="CNC box-build controller visual showcase">
+                <img class="reel-slide is-active" src="./varliklar_v8/assets/prod_v8_02.webp" alt="Exploded 5-axis CNC aluminum box build housing BE-CC-01-A3" loading="lazy" decoding="async">
+                <img class="reel-slide" src="./varliklar_v8/assets/disc_v9_06_boxbuild.webp" alt="Exploded rugged finned carbon-aluminum dual-board CNC field controller" loading="lazy" decoding="async">
+                <img class="reel-slide" src="./varliklar_v8/assets/card2_b_close.webp" alt="Sealed 5-axis machined CNC aluminum enclosure with BEIN Electronic branding" loading="lazy" decoding="async">
+                <img class="reel-slide" src="./varliklar_v8/assets/card2_c_lidless.webp" alt="Open CNC base showing internal harness, relays, and precision port cutouts" loading="lazy" decoding="async">
+                <div class="reel-dots" role="tablist" aria-label="Box build showcase slides"></div>
+              </div>
+              <span class="platform-spec-tag">5-AXIS CNC · HARNESS · INTEGRATION</span>
+              <h3>Industrial CNC Box-Build Controllers</h3>
+              <p>Precision-machined aluminum housings uniting populated carrier boards, optical status indicators, internal wire harnesses, and panel-mount I/O.</p>
+              <a href="#rfq">Inquire</a>
+            </article>
+
+            <article class="platform-card" data-dwell="5400">
+              <div class="platform-media platform-reel" aria-label="Multilayer PCBA visual showcase">
+                <img class="reel-slide is-active" src="./varliklar_v8/assets/prod_v8_03.webp" alt="BE-CC-01-A3 current and voltage routing multilayer circuit board" loading="lazy" decoding="async">
+                <img class="reel-slide" src="./varliklar_v8/assets/qual_v9_01_reflow.webp" alt="10-layer emerald-ENIG aerospace carrier board with fine-pitch QFP and aluminum heatsink" loading="lazy" decoding="async">
+                <img class="reel-slide" src="./varliklar_v8/assets/card3_b_dolly.webp" alt="Low-angle studio view of BE-CC-01-A3 relay banks and isolation slots" loading="lazy" decoding="async">
+                <div class="reel-dots" role="tablist" aria-label="PCBA showcase slides"></div>
+              </div>
+              <span class="platform-spec-tag">SMT · PTH · MULTILAYER · FLEX</span>
+              <h3>Mixed-Technology Multilayer PCBAs</h3>
+              <p>Fine-pitch surface-mount devices combined with high-current relays and through-hole connectors—built through reflow, selective soldering, and optical QA.</p>
+              <a href="#rfq">Inquire</a>
+            </article>
+
+            <article class="platform-card" data-dwell="5800">
+              <div class="platform-media platform-reel" aria-label="Verification and hardware recovery visual showcase">
+                <img class="reel-slide is-active" src="./varliklar_v8/assets/qual_v9_04_ict.webp" alt="4K mixed-signal oscilloscope probing 10-layer ENIG industrial carrier board" loading="lazy" decoding="async">
+                <img class="reel-slide" src="./varliklar_v8/assets/qual_v9_03_xray.webp" alt="Clinical monochrome X-ray radiograph inspecting BGA solder-ball arrays and copper vias" loading="lazy" decoding="async">
+                <img class="reel-slide" src="./varliklar_v8/assets/qual_v9_02_aoi.webp" alt="Optical vision inspection verifying 64-pin QFP alignment and solder fillets" loading="lazy" decoding="async">
+                <div class="reel-dots" role="tablist" aria-label="Verification showcase slides"></div>
+              </div>
+              <span class="platform-spec-tag">OSCILLOSCOPE · AOI · RECOVERY</span>
+              <h3>Hardware Verification, Recovery &amp; Harnesses</h3>
+              <p>Mixed-signal bench bring-up, automated optical inspection, legacy board reverse engineering, and build-to-print custom wire harness fabrication.</p>
+              <a href="#rfq">Inquire</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8A: VERIFICATION & TESTING (on.energy 'list light' Interactive Editorial Showcase + 7 Verified Sectors) -->
+    <section class="quality-section list-light" id="quality" data-theme="light">
+      <div class="container">
+        <div class="quality-top-bar">
+          <div class="section-heading-group">
+            <div class="eyebrow">07 — Quality Assurance</div>
+            <h2 class="section-title">Verification &amp; Testing</h2>
+            <p class="section-subtitle">
+              Every board and enclosed assembly passes five documented checkpoints on our North York floor prior to customer release.
+            </p>
+          </div>
+          <div class="quality-facility-tag">
+            <span class="q-tag-label">North York Production Floor</span>
+            <span class="q-tag-count">05 Inspection Stages</span>
+          </div>
+        </div>
+
+        <div class="quality-editorial-grid">
+          <ol class="quality-ledger" id="quality-ledger" aria-label="Quality and inspection stages">
+            <li class="ledger-row is-active" data-stage="reflow" tabindex="0" role="button" aria-pressed="true">
+              <div class="ledger-row-main">
+                <span class="ledger-num">01</span>
+                <div class="ledger-title-col">
+                  <h3 class="ledger-name">Reflow Soldering</h3>
+                  <span class="ledger-method">Thermal Profiling</span>
+                </div>
+                <span class="ledger-arrow" aria-hidden="true">→</span>
+              </div>
+              <p class="ledger-desc">Multi-zone convection profiles matched to board mass and lead-free alloys for consistent, repeatable solder joints.</p>
+            </li>
+            <li class="ledger-row" data-stage="aoi" tabindex="0" role="button" aria-pressed="false">
+              <div class="ledger-row-main">
+                <span class="ledger-num">02</span>
+                <div class="ledger-title-col">
+                  <h3 class="ledger-name">Optical Inspection (AOI)</h3>
+                  <span class="ledger-method">Placement &amp; Polarity</span>
+                </div>
+                <span class="ledger-arrow" aria-hidden="true">→</span>
+              </div>
+              <p class="ledger-desc">High-resolution orthographic camera inspection confirming component orientation, silkscreen registration, and solder fillets across every board.</p>
+            </li>
+            <li class="ledger-row" data-stage="hidden-joints" tabindex="0" role="button" aria-pressed="false">
+              <div class="ledger-row-main">
+                <span class="ledger-num">03</span>
+                <div class="ledger-title-col">
+                  <h3 class="ledger-name">Hidden-Joint Verification</h3>
+                  <span class="ledger-method">QFN, BGA &amp; Power Pads</span>
+                </div>
+                <span class="ledger-arrow" aria-hidden="true">→</span>
+              </div>
+              <p class="ledger-desc">Sub-surface verification of solder coverage beneath leadless ICs, shielded power inductors, and high-current thermal ground pours.</p>
+            </li>
+            <li class="ledger-row" data-stage="ict" tabindex="0" role="button" aria-pressed="false">
+              <div class="ledger-row-main">
+                <span class="ledger-num">04</span>
+                <div class="ledger-title-col">
+                  <h3 class="ledger-name">Electrical Probing (ICT)</h3>
+                  <span class="ledger-method">Rail &amp; Continuity Check</span>
+                </div>
+                <span class="ledger-arrow" aria-hidden="true">→</span>
+              </div>
+              <p class="ledger-desc">Direct bench probing across test points and switching rails to detect opens, shorts, or value drift before initial power-up.</p>
+            </li>
+            <li class="ledger-row" data-stage="functional" tabindex="0" role="button" aria-pressed="false">
+              <div class="ledger-row-main">
+                <span class="ledger-num">05</span>
+                <div class="ledger-title-col">
+                  <h3 class="ledger-name">Functional Sign-Off</h3>
+                  <span class="ledger-method">Powered Bring-Up</span>
+                </div>
+                <span class="ledger-arrow" aria-hidden="true">→</span>
+              </div>
+              <p class="ledger-desc">Powered firmware bring-up, bus telemetry verification, and complete enclosure harness testing prior to customer packaging.</p>
+            </li>
+          </ol>
+
+          <aside class="quality-preview-panel" id="quality-preview" aria-live="polite">
+            <div class="quality-preview-media" id="quality-preview-media">
+              <img class="quality-preview-layer is-active" data-stage="reflow" src="./varliklar_v8/assets/qual_v9_01_reflow.webp" alt="Precision reflowed SMD components on a matte-dark multilayer circuit board" loading="eager" decoding="async">
+              <img class="quality-preview-layer" data-stage="aoi" src="./varliklar_v8/assets/qual_v9_02_aoi.webp" alt="Orthographic inspection view of populated BE-CC-01-A3 routing circuit board" loading="eager" decoding="async">
+              <img class="quality-preview-layer" data-stage="hidden-joints" src="./varliklar_v8/assets/qual_v9_03_xray.webp" alt="Macro detail of ATMEGA2560, XL6009, LM2596, and 330 shielded inductors on BE-CC-01-A3" loading="eager" decoding="async">
+              <img class="quality-preview-layer" data-stage="ict" src="./varliklar_v8/assets/qual_v9_04_ict.webp" alt="4K mixed-signal oscilloscope probing BE-CC-01-A3 power and logic rails" loading="eager" decoding="async">
+              <img class="quality-preview-layer" data-stage="functional" src="./varliklar_v8/assets/qual_v9_05_functional.webp" alt="BE-CC-01-A3 seated inside machined CNC aluminum housing with internal XH4 harness" loading="eager" decoding="async">
+              <span class="quality-preview-pill" id="quality-preview-pill">01 / 05</span>
+            </div>
+            <div class="quality-preview-meta">
+              <span class="quality-meta-method" id="quality-preview-method">Thermal Profiling</span>
+              <h3 class="quality-meta-title" id="quality-preview-title">Reflow Soldering</h3>
+              <p class="quality-meta-check" id="quality-preview-check">Void-free wetting across fine-pitch SMD and power pads</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="sectors-band" aria-label="Seven served industries">
+          <div class="sectors-head">
+            <h2 class="sectors-title">Seven Industries Served</h2>
+            <p class="sectors-sub">Hardware engineering and assembly delivered across seven industrial sectors.</p>
+          </div>
+          <ul class="sectors-list">
+            <li class="sector-pill"><span class="sector-idx">01</span><span>LED Lighting</span></li>
+            <li class="sector-pill"><span class="sector-idx">02</span><span>Nanotechnology</span></li>
+            <li class="sector-pill"><span class="sector-idx">03</span><span>Construction</span></li>
+            <li class="sector-pill"><span class="sector-idx">04</span><span>Agriculture</span></li>
+            <li class="sector-pill"><span class="sector-idx">05</span><span>Medical</span></li>
+            <li class="sector-pill"><span class="sector-idx">06</span><span>Automotive</span></li>
+            <li class="sector-pill"><span class="sector-idx">07</span><span>Textile</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8B: NORTH YORK ENGINEERING RFQ -->
+    <section class="rfq-section" id="rfq" data-theme="light">
+      <div class="container">
+        <div class="rfq-grid">
+          <div class="rfq-info">
+            <div class="eyebrow">08 — Engineering Inquiry</div>
+            <h2 class="section-title">Start an Engineering Review</h2>
+            <p class="rfq-lead">
+              Share your BOM, 3D CAD model, Gerbers, or a sample unit. Our North York team reviews manufacturability, component sourcing, and delivery schedule directly.
+            </p>
+
+            <dl class="contact-facts">
+              <div class="fact-item">
+                <dt>Facility</dt>
+                <dd>105 Brisbane Rd Unit 2, North York, ON Canada, M3J 2K6</dd>
+              </div>
+              <div class="fact-item">
+                <dt>Direct Phone</dt>
+                <dd><a href="tel:+14167299319">+1 (416) 729-9319</a></dd>
+              </div>
+              <div class="fact-item">
+                <dt>WhatsApp</dt>
+                <dd><a href="https://wa.me/14167299319" target="_blank" rel="noopener noreferrer">Chat on WhatsApp ↗</a></dd>
+              </div>
+            </dl>
+          </div>
+
+          <form class="rfq-form" id="rfq-form" novalidate>
+            <div class="form-row-two">
+              <div class="field-group">
+                <label for="rfq-name">Your name</label>
+                <input type="text" id="rfq-name" name="name" autocomplete="name" placeholder="Full name" required>
+              </div>
+              <div class="field-group">
+                <label for="rfq-email">Work email</label>
+                <input type="email" id="rfq-email" name="email" autocomplete="email" placeholder="you@company.com" required>
+              </div>
+            </div>
+
+            <div class="form-row-two">
+              <div class="field-group">
+                <label for="rfq-discipline">Primary discipline</label>
+                <select id="rfq-discipline" name="discipline">
+                  <option value="pcb-assembly">PCB Assembly</option>
+                  <option value="engineering-designs">Engineering Design</option>
+                  <option value="reverse-engineering">Reverse Engineering</option>
+                  <option value="firmware-development">Firmware Development</option>
+                  <option value="software-development">Software Development</option>
+                  <option value="box-build">Box Build Assembly</option>
+                </select>
+              </div>
+              <div class="field-group">
+                <label for="rfq-inputs">Available project files</label>
+                <select id="rfq-inputs" name="inputs">
+                  <option value="bom-gerbers">BOM &amp; Gerber Package</option>
+                  <option value="cad-model">3D CAD Model &amp; Spec</option>
+                  <option value="sample-unit">Physical Sample Unit</option>
+                  <option value="concept-brief">Concept brief</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="rfq-notes">Project scope and target schedule</label>
+              <textarea id="rfq-notes" name="notes" rows="4" placeholder="Board quantity, enclosure integration scope, or firmware requirements..." required></textarea>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn-submit">Prepare review brief</button>
+              <p class="form-hint">Exports a structured review summary ready for WhatsApp or email.</p>
+              <p class="form-status" id="rfq-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" data-theme="dark">
+    <div class="container">
+      <div class="footer-top">
+        <p class="footer-headline">From schematic to tested hardware.<br>Built in North York.</p>
+        <a class="btn-primary-dark" href="#rfq">
+          <span>Contact North York team</span>
+          <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true">
+            <path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-brand-col">
+          <span class="footer-brand">BEIN Electronic</span>
+          <span class="footer-address">105 Brisbane Rd Unit 2, North York, ON Canada, M3J 2K6</span>
+        </div>
+        <div class="footer-links-col">
+          <a href="tel:+14167299319">+1 (416) 729-9319</a>
+          <a href="https://wa.me/14167299319" target="_blank" rel="noopener noreferrer">Chat on WhatsApp ↗</a>
+          <a href="#disciplines">Disciplines</a>
+          <a href="#workbench">Workbench</a>
+          <a href="#box-build">Box Build</a>
+          <a href="#products">Products</a>
+          <a href="#quality">Quality</a>
+        </div>
+        <p class="footer-copy">© 2026 BEIN Electronic. North York, Ontario, Canada.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

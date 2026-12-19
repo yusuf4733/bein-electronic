@@ -1,0 +1,17 @@
+{
+  "pcb": "./varliklar_v8/assets/pcb_bein_cc01_v8.glb",
+  "manifest": "./varliklar_v8/assets/pcb_bein_cc01_manifest.json",
+  "jaws": "./varliklar_v5/esd_tweezers_v5.glb",
+  "box": "./varliklar_v8/assets/box_bein_cc01_v8.glb",
+  "hdr": "./varliklar_v5/studio_softbox_512.hdr",
+  "product1": "./varliklar_v8/assets/prod_v8_01.webp",
+  "product2": "./varliklar_v8/assets/prod_v8_02.webp",
+  "product3": "./varliklar_v8/assets/prod_v8_03.webp",
+  "product4": "./varliklar_v8/assets/prod_v8_04.webp",
+  "hero": "./varliklar_v8/assets/bein_v8_hero_30fps.mp4",
+  "webm": "./varliklar_v8/assets/bein_v8_hero_30fps.webm",
+  "heroPoster": "./varliklar_v8/assets/bein_v8_hero_poster.webp",
+  "avionics": "./varliklar_v8/assets/bein_v8_avionics_30fps.mp4",
+  "avionicsWebm": "./varliklar_v8/assets/bein_v8_avionics_30fps.webm",
+  "avionicsPoster": "./varliklar_v8/assets/bein_v8_avionics_poster.webp"
+}
